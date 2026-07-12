@@ -20,7 +20,9 @@ That means the model is not answering purely from its own training memory; it is
 
 ## Architecture
 
-![Architecture diagram](resources/architecture-diagram.svg)
+![Architecture Diagram](resources/ArchitectureDiagram.png)
+
+![Flow diagram](resources/architecture-diagram.svg)
 
 ### High-level flow
 
