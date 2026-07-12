@@ -20,7 +20,7 @@ That means the model is not answering purely from its own training memory; it is
 
 ## Architecture
 
-![Architecture Diagram](resources/ArchitectureDiagram.png)
+![Architecture Diagram](resources/ArchitectureDiagram.jpg)
 
 ![Flow diagram](resources/architecture-diagram.svg)
 
