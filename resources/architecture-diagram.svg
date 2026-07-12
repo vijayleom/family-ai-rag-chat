@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+  <rect width="1400" height="820" fill="#fcfdff"/>
+  <text x="70" y="70" font-family="Arial, sans-serif" font-size="34" fill="#17406b">RAG Architecture for Family Tree AI Chat</text>
+
+  <rect x="70" y="140" width="240" height="180" rx="22" fill="#eef6ff" stroke="#6b99c7" stroke-width="2"/>
+  <text x="110" y="210" font-family="Arial, sans-serif" font-size="22" fill="#17406b">User Prompt</text>
+  <text x="95" y="245" font-family="Arial, sans-serif" font-size="18" fill="#4b5b67">Natural language</text>
+
+  <rect x="360" y="140" width="260" height="180" rx="22" fill="#eef6ff" stroke="#6b99c7" stroke-width="2"/>
+  <text x="400" y="210" font-family="Arial, sans-serif" font-size="22" fill="#17406b">Keyword / SQL Mapper</text>
+  <text x="390" y="245" font-family="Arial, sans-serif" font-size="18" fill="#4b5b67">Maps questions to SQL</text>
+
+  <rect x="680" y="140" width="260" height="180" rx="22" fill="#eef6ff" stroke="#6b99c7" stroke-width="2"/>
+  <text x="735" y="210" font-family="Arial, sans-serif" font-size="22" fill="#17406b">Postgres Database</text>
+  <text x="715" y="245" font-family="Arial, sans-serif" font-size="18" fill="#4b5b67">Family tree facts</text>
+
+  <rect x="1000" y="140" width="260" height="180" rx="22" fill="#eef6ff" stroke="#6b99c7" stroke-width="2"/>
+  <text x="1040" y="210" font-family="Arial, sans-serif" font-size="22" fill="#17406b">Vector Memory Store</text>
+  <text x="1035" y="245" font-family="Arial, sans-serif" font-size="18" fill="#4b5b67">Semantic context + past chats</text>
+
+  <rect x="70" y="480" width="240" height="180" rx="22" fill="#eef6ff" stroke="#6b99c7" stroke-width="2"/>
+  <text x="135" y="550" font-family="Arial, sans-serif" font-size="22" fill="#17406b">Ollama LLM</text>
+  <text x="110" y="585" font-family="Arial, sans-serif" font-size="18" fill="#4b5b67">Qwen / Mistral / Llama2</text>
+
+  <rect x="360" y="480" width="260" height="180" rx="22" fill="#eef6ff" stroke="#6b99c7" stroke-width="2"/>
+  <text x="405" y="550" font-family="Arial, sans-serif" font-size="22" fill="#17406b">Response Generator</text>
+  <text x="395" y="585" font-family="Arial, sans-serif" font-size="18" fill="#4b5b67">Injects DB + memory context</text>
+
+  <rect x="680" y="480" width="260" height="180" rx="22" fill="#eef6ff" stroke="#6b99c7" stroke-width="2"/>
+  <text x="725" y="550" font-family="Arial, sans-serif" font-size="22" fill="#17406b">Assistant Answer</text>
+  <text x="715" y="585" font-family="Arial, sans-serif" font-size="18" fill="#4b5b67">Grounded, context-aware reply</text>
+
+  <path d="M310 230 L360 230" stroke="#4e8bb8" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M620 230 L680 230" stroke="#4e8bb8" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M940 230 L1000 230" stroke="#4e8bb8" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M190 320 L190 480" stroke="#4e8bb8" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M490 320 L490 480" stroke="#4e8bb8" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M810 320 L810 480" stroke="#4e8bb8" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4e8bb8"/>
+    </marker>
+  </defs>
+</svg>
